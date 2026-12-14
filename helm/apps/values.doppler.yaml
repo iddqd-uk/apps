@@ -97,12 +97,12 @@ kubeIddqd:
   nginx: {image: ghcr.io/nginxinc/nginx-unprivileged, tag: 1.27-alpine}
 
 errorPages: # https://github.com/tarampampam/error-pages
-  enabled: true
-  appName: error-pages
-  namespace: error-pages
-  # renovate: source=github-releases name=tarampampam/error-pages
-  version: 3.8.1
-  themeName: shuffle
+  nameOverride: error-pages      # label app.kubernetes.io/name (alias would render as `errorPages`)
+  fullnameOverride: error-pages  # keep Deployment/Service/Middleware named `error-pages`
+  namespaceOverride: error-pages
+  traefikMiddleware: {enabled: true} # status codes default to 400-599, query to /{status}
+  config:
+    htmlTemplate: {name: shuffle}
 
 webhookTester: # https://github.com/tarampampam/webhook-tester
   nameOverride: webhook-tester

@@ -11,5 +11,8 @@ dependencies:
 - name: video-dl-bot
   repository: oci://ghcr.io/tarampampam/video-dl-bot/charts
   version: 2.0.1
-digest: sha256:a02d1e06f94871630b8780fb299631b3f6a3660abdc34bfd5e706a52a4a7c867
-generated: "2026-12-14T21:39:09.666554618Z"
+- name: error-pages
+  repository: oci://ghcr.io/tarampampam/error-pages/charts
+  version: 4.2.8
+digest: sha256:0d6b857d864ace1ca90b387ba12a0358f144cfeeba5f06c9e9c0cf06b9090f95
+generated: "2026-12-14T22:50:48.788067265Z"

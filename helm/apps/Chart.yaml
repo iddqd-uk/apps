@@ -27,3 +27,8 @@ dependencies:
     alias: tgVideoDownloaderBot
     version: 2.0.1
     repository: oci://ghcr.io/tarampampam/video-dl-bot/charts
+
+  - name: error-pages
+    alias: errorPages
+    version: 4.2.8
+    repository: oci://ghcr.io/tarampampam/error-pages/charts
