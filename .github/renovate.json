@@ -17,7 +17,7 @@
     },
     {
       "matchManagers": ["helmv3"],
-      "matchPackageNames": ["video-dl-bot"],
+      "matchPackageNames": ["ghcr.io/tarampampam/video-dl-bot/charts/video-dl-bot"],
       "enabled": true,
       "schedule": ["at any time"],
       "minimumReleaseAge": "0 days"

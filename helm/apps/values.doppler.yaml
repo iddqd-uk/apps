@@ -79,19 +79,13 @@ tgVideoDownloaderBot:
   namespaceOverride: tg-video-dl-bot
   deployment:
     affinity: {nodeAffinity: *preferWorkersButAllowMaster}
-    volumes:
-      - name: cookies-file-secret
-        secret:
-          secretName: tg-video-dl-bot-secrets
-          items: [{key: *tgVideoDownloaderBotCookiesFile, path: cookies.txt}]
-    volumeMounts:
-      - name: cookies-file-secret
-        mountPath: /cookies.txt
-        subPath: cookies.txt
-        readOnly: true
   config:
-    botToken: {fromSecret: {enabled: true, secretName: tg-video-dl-bot-secrets, secretKey: *tgVideoDownloaderBotAuthToken}}
-    cookiesFile: /cookies.txt
+    botToken:
+      valueFrom:
+        secretKeyRef: {name: tg-video-dl-bot-secrets, key: *tgVideoDownloaderBotAuthToken}
+    adminIds: "5551765521" # Telegram admin account ID (non-secret, literal)
+    cookies: # chart mounts the Secret RO at /cookies/cookies.txt and sets COOKIES_FILE
+      existingSecret: {name: tg-video-dl-bot-secrets, key: *tgVideoDownloaderBotCookiesFile}
 
 # This is the just an example of the configuration to expose http service over the Ingress with TLS
 kubeIddqd:

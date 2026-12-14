@@ -25,5 +25,5 @@ dependencies:
 
   - name: video-dl-bot
     alias: tgVideoDownloaderBot
-    version: 1.4.4
-    repository: https://tarampampam.github.io/video-dl-bot/helm-charts
+    version: 2.0.1
+    repository: oci://ghcr.io/tarampampam/video-dl-bot/charts

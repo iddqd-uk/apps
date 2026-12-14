@@ -9,7 +9,7 @@ dependencies:
   repository: https://tarampampam.github.io/rssbot-docker/helm-charts
   version: 1.0.0
 - name: video-dl-bot
-  repository: https://tarampampam.github.io/video-dl-bot/helm-charts
-  version: 1.4.4
-digest: sha256:7b89b0a00028aa6cc72332354fffa599cafef030abf95c439e8b2f585da9b5d9
-generated: "2026-10-27T15:12:24.043038865Z"
+  repository: oci://ghcr.io/tarampampam/video-dl-bot/charts
+  version: 2.0.1
+digest: sha256:8f463690e0ab8a7ba73928ed546c32bcd9eda130d6caeb6cd57488405487d750
+generated: "2026-12-14T21:17:42.720604043Z"
