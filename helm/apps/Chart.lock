@@ -2,14 +2,14 @@ dependencies:
 - name: webhook-tester
   repository: https://tarampampam.github.io/webhook-tester/helm-charts
   version: 2.3.0
-- name: proxy-3proxy
-  repository: https://tarampampam.github.io/3proxy-docker/helm-charts
-  version: 1.13.0
+- name: the3proxy
+  repository: oci://ghcr.io/tarampampam/3proxy/charts
+  version: 2.8.0
 - name: rssbot
   repository: https://tarampampam.github.io/rssbot-docker/helm-charts
   version: 1.0.0
 - name: video-dl-bot
   repository: oci://ghcr.io/tarampampam/video-dl-bot/charts
   version: 2.0.1
-digest: sha256:8f463690e0ab8a7ba73928ed546c32bcd9eda130d6caeb6cd57488405487d750
-generated: "2026-12-14T21:17:42.720604043Z"
+digest: sha256:a02d1e06f94871630b8780fb299631b3f6a3660abdc34bfd5e706a52a4a7c867
+generated: "2026-12-14T21:39:09.666554618Z"

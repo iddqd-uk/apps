@@ -13,10 +13,10 @@ dependencies:
     version: 2.3.0
     repository: https://tarampampam.github.io/webhook-tester/helm-charts
 
-  - name: proxy-3proxy
+  - name: the3proxy
     alias: httpProxy
-    version: 1.13.0
-    repository: https://tarampampam.github.io/3proxy-docker/helm-charts
+    version: 2.8.0
+    repository: oci://ghcr.io/tarampampam/3proxy/charts
 
   - name: rssbot
     alias: tgRssBot

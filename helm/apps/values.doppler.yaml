@@ -43,11 +43,13 @@ httpProxy: # https://github.com/tarampampam/3proxy-docker
       limits: {memory: 128Mi, cpu: 800m}
       requests: {memory: 16Mi, cpu: 200m}
     affinity: {nodeAffinity: *preferWorkersButAllowMaster}
+    env: # auth is sourced from the ESO secret via env (chart enables auth when PROXY_LOGIN/PASSWORD are set)
+      - name: PROXY_LOGIN
+        valueFrom: {secretKeyRef: {name: proxy-3proxy-secrets, key: *httpProxyLogin}}
+      - name: PROXY_PASSWORD
+        valueFrom: {secretKeyRef: {name: proxy-3proxy-secrets, key: *httpProxyPassword}}
   config:
     log: {enabled: false}
-    auth:
-      login: {fromSecret: {enabled: true, secretName: proxy-3proxy-secrets, secretKey: *httpProxyLogin}}
-      password: {fromSecret: {enabled: true, secretName: proxy-3proxy-secrets, secretKey: *httpProxyPassword}}
     dns: {primaryResolver: 1.1.1.1, secondaryResolver: 8.8.8.8}
 
 tgProxy: # https://github.com/9seconds/mtg/releases
