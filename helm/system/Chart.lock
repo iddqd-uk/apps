@@ -1,9 +1,9 @@
 dependencies:
 - name: traefik
   repository: https://helm.traefik.io/traefik
-  version: 42.2.0
+  version: 43.0.0
 - name: external-secrets
   repository: https://charts.external-secrets.io
-  version: 2.14.0
-digest: sha256:6a9e635ef4d1b342bd92703f997679316b4a9d8720d63904bb9bf4a4dcdcb3be
-generated: "2026-11-01T02:11:48.546467705Z"
+  version: 2.15.0
+digest: sha256:91b7897f1cec85f19ae5475963e79d658eb119b7e880320f8459174f2c25082d
+generated: "2026-12-01T02:08:45.409975683Z"
