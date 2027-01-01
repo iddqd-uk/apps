@@ -9,8 +9,8 @@ icon: https://avatars.githubusercontent.com/u/110490746
 
 dependencies:
   - name: traefik
-    version: 43.0.0
+    version: 43.4.0
     repository: https://helm.traefik.io/traefik
   - name: external-secrets
-    version: 2.15.0
+    version: 3.0.0
     repository: https://charts.external-secrets.io
