@@ -6,7 +6,7 @@
 ## Docker image.                                                                                               ##
 #################################################################################################################
 
-FROM docker.io/library/alpine:3.24.4
+FROM docker.io/library/alpine:3.25.1
 
 # install kubectl (https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/)
 RUN set -x \
